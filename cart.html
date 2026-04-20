@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cart</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+  <div class="logo"><span>Z</span>iva</div>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="shop.html">Shop</a></li>
+    <li><a href="brands.html">Brands</a></li>
+    <li><a href="account.html">Account</a></li>
+    <li><a href="cart.html">Cart 🛒</a></li>
+     <li><a href="ziva-ai.html" class="ai-btn">✨ Glam Gennie</a></li>
+  </ul>
+</nav>
+
+<section class="section">
+  <h2>Your Cart</h2>
+
+  <!-- CART ITEMS WILL LOAD HERE -->
+  <div id="cart-items"></div>
+
+  <!-- TOTAL -->
+  <h3 id="total">Total: ₹0</h3>
+
+  <!-- CHECKOUT -->
+  <button onclick="checkout()" class="btn">Proceed to Buy</button>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

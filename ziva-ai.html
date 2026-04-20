@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ziva's Glam Gennie ✨</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ffe4e9, #ffd6e0, #fff0f5);
+}
+
+/* HEADER */
+.gennie-header {
+    text-align: center;
+    padding: 40px;
+}
+
+.gennie-header h1 {
+    font-size: 2.5rem;
+    color: #ff4d6d;
+}
+
+.gennie-header p {
+    color: #555;
+}
+
+/* CHAT */
+#chat-box {
+    width: 90%;
+    max-width: 500px;
+    margin: auto;
+    height: 300px;
+    overflow-y: auto;
+    background: white;
+    padding: 15px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.message {
+    margin: 8px;
+    padding: 10px;
+    border-radius: 15px;
+}
+
+.user { background: #ffd6e0; text-align: right; }
+.bot { background: #f1f1f1; }
+
+/* INPUT */
+.input-area {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.input-area input {
+    width: 60%;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+}
+
+.input-area button {
+    margin-left: 5px;
+    padding: 10px;
+    border: none;
+    border-radius: 20px;
+    background: #ff4d6d;
+    color: white;
+    cursor: pointer;
+}
+
+/* PRODUCTS */
+#product-suggestions {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.product-card {
+    background: white;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 15px;
+    display: inline-block;
+}
+
+/* FACE + QUIZ */
+.section-box {
+    text-align: center;
+    margin-top: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo"><span>Z</span>IVA</div>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="shop.html">Shop</a></li>
+  </ul>
+</nav>
+
+<!-- HEADER -->
+<div class="gennie-header">
+  <h1>✨ Ziva's Glam Gennie ✨</h1>
+  <p>Your magical beauty bestie 💄 Ask me anything!</p>
+</div>
+
+<!-- CHAT -->
+<div id="chat-box"></div>
+
+<div class="input-area">
+  <input type="text" id="user-input" placeholder="Ask me your beauty question...">
+  <button onclick="sendMessage()">Send</button>
+  <button onclick="startVoice()">🎤</button>
+</div>
+
+<!-- PRODUCTS -->
+<div id="product-suggestions"></div>
+
+<!-- FACE SCAN -->
+<div class="section-box">
+  <h2>📸 Face Magic Scan</h2>
+  <input type="file" id="imageUpload">
+  <button onclick="analyzeFace()">Reveal My Shade ✨</button>
+  <p id="face-result"></p>
+</div>
+
+<!-- QUIZ -->
+<div class="section-box">
+  <h2>💄 Beauty Quiz</h2>
+
+  <select id="skinType">
+    <option value="">Skin Type</option>
+    <option value="oily">Oily</option>
+    <option value="dry">Dry</option>
+  </select>
+
+  <select id="tone">
+    <option value="">Skin Tone</option>
+    <option value="fair">Fair</option>
+    <option value="medium">Medium</option>
+    <option value="dark">Dark</option>
+  </select>
+
+  <button onclick="getRoutine()">Get My Glow Routine ✨</button>
+  <p id="quiz-result"></p>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

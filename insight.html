@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Insight Cosmetics Products</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+/* Quantity box */
+.qty {
+  width: 60px;
+  padding: 5px;
+  margin: 8px 0;
+}
+
+/* Button style */
+.card button {
+  background: #ff4d6d;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.card button:hover {
+  background: #e63950;
+}
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar">
+  <div class="logo"><span>Z</span>iva</div>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="shop.html">Shop</a></li>
+    <li><a href="brands.html">Brands</a></li>
+    <li><a href="account.html">Account</a></li>
+    <li><a href="cart.html">Cart 🛒</a></li>
+  </ul>
+</nav>
+
+<section class="section">
+  <h2>Insight Cosmetics Products</h2>
+
+  <div class="cards">
+
+    <!-- PRODUCT 1 -->
+    <div class="card">
+      <img src="insight skin tint.webp">
+      <h3>INSIGHT Skin Tint 5-in-1 Serum Foundation</h3>
+      <p>Lightweight coverage with natural flawless finish.</p>
+      <p><b>₹320</b></p>
+
+      <input type="number" value="1" min="1" class="qty">
+      <button onclick="addToCart('INSIGHT Skin Tint 5-in-1 Serum Foundation',320,'insight skin tint.webp',this.previousElementSibling.value)">
+        Add to Cart
+      </button>
+    </div>
+
+    <!-- PRODUCT 2 -->
+    <div class="card">
+      <img src="insight primer.webp">
+      <h3>Insight 3-in-1 Primer</h3>
+      <p>Primer, moisturizer & sunscreen in one.</p>
+      <p><b>₹290</b></p>
+
+      <input type="number" value="1" min="1" class="qty">
+      <button onclick="addToCart('Insight 3-in-1 Primer',290,'insight primer.webp',this.previousElementSibling.value)">
+        Add to Cart
+      </button>
+    </div>
+
+    <!-- PRODUCT 3 -->
+    <div class="card">
+      <img src="insight concealer.webp">
+      <h3>Insight Pro Concealer Palette</h3>
+      <p>Covers dark circles & blemishes perfectly.</p>
+      <p><b>₹200</b></p>
+
+      <input type="number" value="1" min="1" class="qty">
+      <button onclick="addToCart('Insight Pro Concealer Palette',200,'insight concealer.webp',this.previousElementSibling.value)">
+        Add to Cart
+      </button>
+    </div>
+
+    <!-- PRODUCT 4 -->
+    <div class="card">
+      <img src="insight lipstick.webp">
+      <h3>Insight Matte Lipstick</h3>
+      <p>Highly pigmented & long-lasting matte finish.</p>
+      <p><b>₹120</b></p>
+
+      <input type="number" value="1" min="1" class="qty">
+      <button onclick="addToCart('Insight Matte Lipstick',120,'insight lipstick.webp',this.previousElementSibling.value)">
+        Add to Cart
+      </button>
+    </div>
+
+    <!-- PRODUCT 5 -->
+    <div class="card">
+      <img src="insight lipgloss.webp">
+      <h3>Insight Lip Gloss</h3>
+      <p>Glossy shine with smooth hydration.</p>
+      <p><b>₹165</b></p>
+
+      <input type="number" value="1" min="1" class="qty">
+      <button onclick="addToCart('Insight Lip Gloss',165,'insight lipgloss.webp',this.previousElementSibling.value)">
+        Add to Cart
+      </button>
+    </div>
+
+    <!-- PRODUCT 6 -->
+    <div class="card">
+      <img src="insight compact.webp">
+      <h3>Insight Compact Powder</h3>
+      <p>Controls oil & gives a smooth matte look.</p>
+      <p><b>₹180</b></p>
+
+      <input type="number" value="1" min="1" class="qty">
+      <button onclick="addToCart('Insight Compact Powder',180,'insight compact.webp',this.previousElementSibling.value)">
+        Add to Cart
+      </button>
+    </div>
+
+    <!-- PRODUCT 7 -->
+    <div class="card">
+      <img src="insight mascara.webp">
+      <h3>Insight Mascara</h3>
+      <p>Defines lashes with volume & length.</p>
+      <p><b>₹199</b></p>
+
+      <input type="number" value="1" min="1" class="qty">
+      <button onclick="addToCart('Insight Mascara',199,'insight mascara.webp',this.previousElementSibling.value)">
+        Add to Cart
+      </button>
+    </div>
+
+    <!-- PRODUCT 8 -->
+    <div class="card">
+      <img src="insight eyeliner.webp">
+      <h3>Insight Liquid Eyeliner</h3>
+      <p>Precision tip with deep black color.</p>
+      <p><b>₹110</b></p>
+
+      <input type="number" value="1" min="1" class="qty">
+      <button onclick="addToCart('Insight Liquid Eyeliner',110,'insight eyeliner.webp',this.previousElementSibling.value)">
+        Add to Cart
+      </button>
+    </div>
+
+    <!-- PRODUCT 9 -->
+    <div class="card">
+      <img src="insight blush.webp">
+      <h3>Insight Blush Stick</h3>
+      <p>Soft, natural flush for glowing cheeks.</p>
+      <p><b>₹140</b></p>
+
+      <input type="number" value="1" min="1" class="qty">
+      <button onclick="addToCart('Insight Blush Stick',140,'insight blush.webp',this.previousElementSibling.value)">
+        Add to Cart
+      </button>
+    </div>
+
+    <!-- PRODUCT 10 -->
+    <div class="card">
+      <img src="insight highligter.webp">
+      <h3>Insight Highlighter</h3>
+      <p>Shimmery glow for a radiant finish.</p>
+      <p><b>₹210</b></p>
+
+      <input type="number" value="1" min="1" class="qty">
+      <button onclick="addToCart('Insight Highlighter',210,'insight highligter.webp',this.previousElementSibling.value)">
+        Add to Cart
+      </button>
+    </div>
+
+  </div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
